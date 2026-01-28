@@ -91,7 +91,6 @@ export default function Results() {
         {showSuccess && (
           <div className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 animate-in fade-in duration-300">
             <div className="bg-gradient-to-br from-green-600 to-emerald-600 p-8 sm:p-12 rounded-3xl shadow-2xl text-center animate-in zoom-in-95 duration-500">
-              <div className="text-7xl sm:text-9xl mb-4 animate-bounce">🎉</div>
               <h2 className="text-3xl sm:text-5xl font-black mb-2">SAVED!</h2>
               <p className="text-lg sm:text-2xl text-green-100">Your score is on the leaderboard!</p>
             </div>
